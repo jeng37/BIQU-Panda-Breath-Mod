@@ -3,6 +3,14 @@
 <!-- REPO_VIEWS_BADGE_END -->
 
 # BIQU Panda Breath Mod 🚀
+
+<!-- label-dev:badges:start -->
+<p>
+  <img alt="views" src="https://komarev.com/ghpvc/?username=jeng37-biqu-panda-breath-mod&label=views&color=0e75b6&style=flat">
+  <a href="https://buymeacoffee.com/jeng37"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black"></a>
+</p>
+<!-- label-dev:badges:end -->
+
 ### Panda Logic Sync v1.9.3 (Bug Fix Release)
 
 Intelligent control system for the **BIQU Panda Breath** chamber heater.
