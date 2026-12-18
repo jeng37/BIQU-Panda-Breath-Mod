@@ -297,9 +297,3 @@ MIT License
 
 Use at your own risk.
 Always follow fire safety regulations when operating heated 3D printer enclosures.
-
-
----
-The SyncTERM package is already configured for the bOX BBS. You can also connect with any ANSI-capable terminal such as SyncTERM, ZOC, NetRunner, PuTTY, or another classic Telnet/ANSI client.
-
-> Nostalgia mode: real old-school PCBoard BBS experience.
